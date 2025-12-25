@@ -1,0 +1,100 @@
+.dashboard-page {
+  min-height: 100vh;
+  background-color: white;
+}
+
+.main-content {
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-section {
+  text-align: left;
+}
+
+.welcome-section h1 {
+  color: #000;
+  font-size: 42px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.user-name {
+  color: #f97316;
+}
+
+.user-info {
+  margin-bottom: 40px;
+}
+
+.user-info p {
+  color: #6b7280;
+  font-size: 18px;
+}
+
+.user-info strong {
+  color: #374151;
+  font-weight: 600;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.info-card {
+  background-color: #f9fafb;
+  border-radius: 12px;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+}
+
+.info-card h3 {
+  color: #1f2937;
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-card li {
+  color: #4b5563;
+  font-size: 16px;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.info-card li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #f97316;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .welcome-section h1 {
+    font-size: 32px;
+  }
+  
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .main-content {
+    padding: 25px 15px;
+  }
+}

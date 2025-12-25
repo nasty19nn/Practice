@@ -1,0 +1,114 @@
+/* components/menu/DishCard/DishCard.css */
+.dish-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.dish-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.dish-card.unavailable {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dish-card.unavailable:hover {
+  transform: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dish-image {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(135deg, #fef3e2 0%, #fed7aa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-placeholder {
+  width: 120px;
+  height: 120px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.dish-emoji {
+  font-size: 60px;
+}
+
+.dish-info {
+  padding: 20px;
+}
+
+.dish-name {
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.dish-price {
+  color: #f97316;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.dish-availability {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.availability-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.availability-dot.available {
+  background-color: #10b981;
+}
+
+.availability-dot.unavailable {
+  background-color: #ef4444;
+}
+
+.availability-text {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background: #ea580c;
+}
+
+.dish-card.unavailable .add-to-cart-btn {
+  display: none;
+}
